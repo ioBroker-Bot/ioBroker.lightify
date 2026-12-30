@@ -51,7 +51,7 @@ Please configure first all devices via Lightify app.
     ### **WORK IN PROGRESS**
 -->
 ### **WORK IN PROGRESS**
-- (iobroker-bot) Adapter requires node.js >= 20 now.
+- (copilot) Adapter requires node.js >= 22.22.2 now
 - (mcm1957) Adapter requires node.js >= 18 and js-controller >= 5 now
 - (mcm1957) Dependencies have been updated
 
